@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-21",
-    "timestamp": "2026-08-21T11:32:08Z",
-    "rustledger_ms": 26.5,
-    "beancount_ms": 1285.3,
-    "ledger_ms": 73.8,
-    "hledger_ms": 646.3
-  },
-  {
     "date": "2026-08-22",
     "timestamp": "2026-08-22T02:48:15Z",
     "rustledger_ms": 19.7,
@@ -718,5 +710,13 @@
     "beancount_ms": 1175.9,
     "ledger_ms": 64.6,
     "hledger_ms": 212.2
+  },
+  {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T02:45:50Z",
+    "rustledger_ms": 22.3,
+    "beancount_ms": 828.3,
+    "ledger_ms": 56.5,
+    "hledger_ms": 175.5
   }
 ]
