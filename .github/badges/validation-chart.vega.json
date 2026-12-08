@@ -17,15 +17,15 @@
   "signals": [
     {
       "name": "rustledger_ms",
-      "value": 20.4
+      "value": 24.9
     },
     {
       "name": "max_ms",
-      "value": 564.4
+      "value": 609.7
     },
     {
       "name": "bench_date",
-      "value": "2026-12-07"
+      "value": "2026-12-08"
     },
     {
       "name": "smallBarThreshold",
@@ -39,29 +39,29 @@
         {
           "tool": "rustledger",
           "label": "rustledger",
-          "time_ms": 20.4,
-          "baseline_ms": 564.4,
+          "time_ms": 24.9,
+          "baseline_ms": 609.7,
           "color": "#00d4aa"
         },
         {
           "tool": "ledger",
           "label": "ledger (C++)",
-          "time_ms": 67.0,
-          "baseline_ms": 564.4,
+          "time_ms": 94.5,
+          "baseline_ms": 609.7,
           "color": "#9b59b6"
         },
         {
           "tool": "hledger",
           "label": "hledger (Haskell)",
-          "time_ms": 124.0,
-          "baseline_ms": 564.4,
+          "time_ms": 163.5,
+          "baseline_ms": 609.7,
           "color": "#e74c3c"
         },
         {
           "tool": "beancount",
           "label": "beancount (Python)",
-          "time_ms": 564.4,
-          "baseline_ms": 564.4,
+          "time_ms": 609.7,
+          "baseline_ms": 609.7,
           "color": "#f4b942"
         }
       ],
